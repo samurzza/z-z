@@ -1,0 +1,490 @@
+body {
+  padding: 10px 0 0 40px;
+  box-sizing: 0;
+  background-color: hsl(20, 50%, 98%);
+  position: relative;
+}
+
+h1 {
+  margin-left: 35px;
+}
+
+.meal {
+  margin: 10px;
+  /* padding: 5px; */
+  position: relative;
+}
+
+img {
+  width: 250px;
+  height: 250px;
+  border-radius: 15px;
+}
+
+button.addCar:not(button.add) {
+  position: absolute;
+  width: 120px;
+  height: 40px;
+  border-radius: 30px;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #ddd;
+  left: 30%;
+  bottom: 30%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button img {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+}
+
+.parent {
+  width: 840px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+/* ____________________________________________ */
+
+@font-face {
+  font-family: "locanta";
+  src: url(/assets/fonts/RedHatText-VariableFont_wght.ttf);
+}
+
+p {
+  font-family: "locanta";
+}
+
+p.type {
+  color: hsl(7, 20%, 60%);
+  font-weight: 400;
+  margin-top: 25px;
+}
+
+p.mealName {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+p.price {
+  font-weight: 700;
+  color: hsl(14, 86%, 42%);
+}
+
+h1 {
+  font-family: "locanta";
+  font-size: 46px;
+  font-weight: 700;
+}
+
+/* _____________________________________________________ */
+
+button.add {
+  background-color: hsl(14, 86%, 42%);
+  color: white;
+  position: absolute;
+  width: 120px;
+  height: 40px;
+  border-radius: 30px;
+  align-items: center;
+  border: 1px solid hsl(14, 86%, 42%);
+  left: 30%;
+  bottom: 30%;
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+
+button.add::after {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border: 1px solid white;
+  border-radius: 50%;
+  position: absolute;
+  right: 12.7px;
+  /* display: inline; */
+}
+
+button.add::before {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border: 1px solid white;
+  border-radius: 50%;
+  position: absolute;
+  left: 12.3px;
+  /* display: inline; */
+}
+
+button.add img {
+  width: 10px;
+  height: 10px;
+  margin: 10px;
+  /* display: ; */
+  cursor: pointer;
+  z-index: 1;
+}
+
+/* ____________________________________________ */
+
+h2 {
+    color: hsl(14, 86%, 42%);
+      font-family: "locanta";
+        font-size: 35px;
+        font-weight: 700;
+}
+
+.nomeal {
+  font-family: "locanta";
+    font-size: 15px;
+    font-weight: 400;
+      margin: 15px 100px;
+}
+
+.car {
+  width: 450px;
+  background-color: rgb(255, 255, 255);
+  position: absolute;;
+  left: 900px;
+  top: 60px;
+  padding: 20px;
+  border-radius: 25px;
+}
+
+.car .hid img {
+  margin: 25px 30%;
+  width: 150px;
+  height: 150px;
+}
+
+.car hr {
+  width: 400px;
+  border-color: hsl(13, 31%, 94%)
+}
+
+/* !@!@!@!@!@!@!@@!@!@!@!@@!@@!@!@@!@ */
+
+.food {
+  padding: 10px;
+}
+
+.food p{
+  font-family: "locanta";
+  font-size: 17px;
+  display: inline;
+}
+
+.food p.foodName {
+  font-weight: 700;
+}
+
+.food div.tafasil {
+  padding-top: 5px;
+    position: relative;
+  
+}
+
+.food div.tafasil p.math {
+  color: hsl(14, 86%, 42%);
+  font-weight: 600;
+}
+
+.food div.tafasil p.salery {
+  color: hsl(14, 25%, 72%);
+  margin-right: 8px;
+}
+
+.food div.tafasil p.total {
+  color: hsl(7, 20%, 60%);
+  
+}
+
+.food div.tafasil img {
+    width: 15px;
+      height: 15px;
+      position: absolute;
+      right: 7px;
+      top: -6px;
+      z-index: 1;
+      padding: 10px;
+}
+
+.food div.tafasil::before {
+  content: "";
+  position: absolute;
+    width: 30px;
+  height: 30px;
+  right: 7.7px;
+  top: -5.3px;
+  border-radius: 50%;
+  border: 1px solid hsl(14, 25%, 72%);
+}
+
+/* ---------------------------------------------- */
+
+.carTotal {
+  font-family: "locanta";
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 25px;
+}
+
+p.carToplam {
+  font-size: 30px;
+  margin: 0;
+}
+
+
+
+.car .res {
+  margin: 25px;
+  display: flex;
+  background-color: hsl(20, 50%, 98%)
+}
+
+.car .res img {
+  width: 25px;
+  height: 25px;
+  margin: 15px 5px 15px 20px;
+}
+
+.car .res p {
+  margin-left: 25px;
+}
+
+.car button.conferm {
+      width: 250px;
+        margin: 25px 100px;
+        height: 50px;
+        border-radius: 26px;
+        background-color: hsl(14, 86%, 42%);
+        color: white;
+        outline: none;
+        font-family: 'locanta';
+        border: none;
+        font-size: 20px;
+        font-weight: 600;
+}
+
+/* _____________________________________________________ */
+/* _____________________________________________________ */
+
+.confirmBtn {
+  position:absolute;
+  margin: 0;
+  
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #00000080;
+  z-index: 10;
+  display: none;
+    justify-content: center;
+      align-items: center;
+}
+
+.modal {
+  width: 500px;
+  /* height: 700px; */
+  background-color: white;
+  padding: 20px;
+  margin-top: 100px;
+  border-radius: 5px;
+}
+
+.modal img {
+  width: 50px;
+  height: 50px;
+}
+
+.modal h2 {
+  color: black;
+}
+
+.modalContent .food div.tafasil::before{
+  content: "";
+  display: none;
+}
+
+.modalContent .food{
+  position: relative;
+  height: 100px;
+}
+
+.food #img {
+  display: none;
+}
+
+.modalContent .food #img {
+  display: block;
+  height: 80px;
+  width: 80px;
+  border-radius: 0px;
+  margin: 5px;
+  position: absolute;
+}
+
+.modalContent .food p.foodName {
+      position: absolute;
+        top: 11px;
+        left: 110px;
+}
+
+.modalContent .food div.tafasil {
+    top: 52px;
+    left: 110px;
+    width: 364px;
+}
+
+.modalContent .food div.tafasil img{
+  display: none;
+}
+.modalContent .food hr{
+    position: absolute;
+    width: 95%;
+    bottom: 0px;
+    border-color: #ffffff57;
+}
+
+.modalContent {
+  margin-bottom: 15px;
+  background-color: hsl(13, 31%, 94%);
+  /* display: flex; */
+}
+
+.modalContent .food div.tafasil p.total {
+    right: 0px;
+    bottom: -17px;
+    position: absolute;
+}
+
+.daler {
+      font-family: 'locanta';
+        color: indianred;
+        margin-left: 3px;
+        font-size: larger;
+}
+
+.x {
+      margin-right: 15px;
+}
+
+#closeModal {
+  width: 250px;
+    margin: 25px 100px;
+    height: 50px;
+    border-radius: 26px;
+    background-color: hsl(14, 86%, 42%);
+    color: white;
+    outline: none;
+    font-family: 'locanta';
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+@media   (min-width: 320px) and (max-width: 390px){
+  .parent {
+    width: 300px;
+  }
+
+    h1 {
+      margin-left: 5px;
+    }
+
+    h2 {
+          font-size: 25px;
+          margin-left: 15px;
+    }
+
+    .car .hid img {
+      width:115px;
+      height: 115;
+    }
+  
+    .nomeal {
+      margin: 15px 20px;
+      font-size: 15px;
+    }
+
+    .food p {
+      font-size: 13px;
+    }
+
+    .food div.tafasil::before {
+      width: 25px;
+      height: 25px;
+    }
+
+    .food div.tafasil img {
+      width: 12px;
+      height: 12px;
+      right: 5px;
+      top: -8px;
+    }
+
+    p.carToplam {
+      font-size: 25px;
+    }
+
+    .car .res {
+      margin: 7px;
+    }
+
+    .car .res p {
+      margin-left: 0px;
+    }
+
+    .car button.conferm {
+      width: 220px;
+      margin: 10px 40px;
+    }
+
+    .car {
+      left: 0px;
+      top: 3800px;
+      padding: 5px;
+      width: 300px;
+      margin-left: 25px;
+    }
+
+    .modal {
+      width: 80%;
+      position: absolute;
+      bottom: -0px;
+    }
+
+    #closeModal {
+      width: 220px;
+      margin: 14px 35px;
+    }
+
+    .car hr {
+      width: 275px;
+    }
+
+    .modalContent .food div.tafasil p.total {
+      bottom: -10px;
+    }
+
+    .modalContent .food div.tafasil {
+      width: 149px;
+    }
+
+    .car button.conferm {
+          width: 250px;
+            margin: 5px 30px;
+    }
+}

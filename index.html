@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+  <link rel="stylesheet" href="/style.css" />
+
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="grid">
+
+  
+  <h1>Desserts</h1>
+
+
+  <div class="parent"></div>
+
+  <div class="car">
+    <h2>Your Cart ( <span>0</span> )</h2>
+    <div class="content">
+      <div class="hid">
+        <img src="/assets/images/illustration-empty-cart.svg" alt="">
+        <div class="nomeal">Your added items will appear here</div>
+      </div>
+    </div>
+    <div style="display: none;" class="pey">
+      <div class="carTotal">
+        <p>order total</p>
+        <p class="carToplam"><span>$</span></p>
+      </div>
+
+      <div class="res">
+        <img src="/assets/images/icon-carbon-neutral.svg" alt="">
+        <p>The is a carbon-neutral delivery</p>
+      </div>
+
+      <button class="conferm">conferm order</button>
+    </div>
+  </div>
+
+  
+    <div class="confirmBtn">
+      
+      <div class="modal" id="orderModal">
+        <img src="/assets/images/icon-order-confirmed.svg" alt="">
+        <h2>Conferm Order</h2>
+        <p>We hope you enjoy your food!</p>
+        
+        <div class="modalContent">
+        </div>
+        
+        <button id="closeModal">Start New Order</button>
+      </div>
+      
+    </div>
+</div>
+
+  <script src="/js.js"></script>
+</body>
+
+</html>
